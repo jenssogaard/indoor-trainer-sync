@@ -77,6 +77,7 @@ header.top {
 }
 
 .logo {
+  flex-shrink: 0;
   display: flex;
   align-items: center;
   gap: 10px;
@@ -96,6 +97,7 @@ nav a {
   text-decoration: none;
   margin-left: 20px;
   font-size: 15px;
+  white-space: nowrap;
 }
 nav a:hover {
   color: var(--text);
@@ -320,5 +322,38 @@ footer p {
   }
   nav a {
     margin-left: 14px;
+  }
+}
+
+/* Phones: the menu moves under the name and its links get finger-sized tap areas. */
+@media (max-width: 640px) {
+  header.top {
+    flex-wrap: wrap;
+    padding: 16px 0 4px;
+  }
+  nav {
+    display: flex;
+    flex-wrap: wrap;
+    width: 100%;
+    margin: 6px 0 0 -10px;
+  }
+  nav a {
+    margin-left: 0;
+    padding: 10px;
+  }
+}
+
+/* Touch-only devices can't run the Mac app: show where to download instead of the button. */
+.phone-hint {
+  display: none;
+}
+@media (hover: none) and (pointer: coarse) {
+  .mac-download {
+    display: none;
+  }
+  .phone-hint {
+    display: block;
+    font-weight: 600;
+    margin: 0;
   }
 }
