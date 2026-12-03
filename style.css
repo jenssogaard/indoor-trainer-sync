@@ -88,11 +88,7 @@ header.top {
   width: 30px;
   height: 30px;
   border-radius: 8px;
-  background: var(--accent);
-  color: #fff;
-  display: grid;
-  place-items: center;
-  font-size: 16px;
+  display: block;
 }
 
 nav a {
@@ -135,6 +131,18 @@ h1 {
   margin: 0 0 28px;
 }
 
+.fine {
+  margin: 12px 0 0;
+  font-size: 14px;
+  color: var(--muted);
+}
+.install {
+  max-width: 46rem;
+  padding-left: 1.3em;
+}
+.install li {
+  margin-bottom: 12px;
+}
 .btn {
   display: inline-block;
   padding: 12px 22px;

@@ -4,6 +4,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>IndoorTrainerSync</title>
+    <link rel="icon" href="icon.svg" type="image/svg+xml" />
     <meta
       name="description"
       content="A small macOS app that automatically sends your Zwift rides to your Suunto account, so indoor training counts toward your training load."
@@ -14,11 +15,13 @@
     <div class="wrap">
       <header class="top">
         <a class="logo" href="./"
-          ><span class="logo-mark">↗</span>IndoorTrainerSync</a
+          ><img class="logo-mark" src="icon.svg" alt="" />IndoorTrainerSync</a
         >
         <nav>
+          <a href="#download">Download</a>
           <a href="#how">How it works</a>
           <a href="#faq">FAQ</a>
+          <a href="#help">Help</a>
           <a href="privacy.html">Privacy</a>
           <a href="terms.html">Terms</a>
         </nav>
@@ -26,12 +29,21 @@
 
       <div class="hero">
         <div>
-          <span class="badge">In development · Compatible with Suunto</span>
+          <span class="badge">Beta · Compatible with Suunto</span>
           <h1>Your Zwift rides, in your Suunto training load.</h1>
           <p class="lead">
             A small macOS app that sends every Zwift ride to your Suunto account
             automatically, so indoor training finally counts toward your TSS,
             fitness and form.
+          </p>
+          <a
+            class="btn"
+            href="https://github.com/jenssogaard/indoor-trainer-sync/releases/latest/download/IndoorTrainerSync.zip"
+            >Download for Mac</a
+          >
+          <p class="fine">
+            Free beta · macOS 14 or later · Apple silicon and Intel ·
+            <a href="#download">How to install</a>
           </p>
         </div>
 
@@ -72,6 +84,32 @@
           </div>
         </div>
       </div>
+
+      <section id="download">
+        <h2>Install the beta</h2>
+        <ol class="install">
+          <li>
+            <a
+              href="https://github.com/jenssogaard/indoor-trainer-sync/releases/latest/download/IndoorTrainerSync.zip"
+              >Download IndoorTrainerSync</a
+            >, open the zip file and drag <strong>IndoorTrainerSync</strong> to
+            your <strong>Applications</strong> folder.
+          </li>
+          <li>
+            Open it. The app is notarized by Apple, so it opens like any other
+            app.
+          </li>
+          <li>
+            When asked, allow access to your <strong>Documents</strong> folder,
+            where Zwift saves your rides.
+          </li>
+          <li>
+            Click <strong>Agree and connect with Suunto</strong> and sign in.
+            New rides upload from then on; older ones only when you click
+            <strong>Upload</strong>.
+          </li>
+        </ol>
+      </section>
 
       <section id="how">
         <h2>How it works</h2>
@@ -127,10 +165,10 @@
             </p>
           </div>
           <div class="card">
-            <h3>No duplicates</h3>
+            <h3>You choose what uploads</h3>
             <p>
-              Each ride is uploaded once. Skip rides you also recorded on your
-              watch.
+              Synced rides aren't sent again. If you also record rides on your
+              watch, turn off automatic upload and pick rides yourself.
             </p>
           </div>
           <div class="card">
@@ -188,10 +226,30 @@
         </details>
       </section>
 
+      <section id="help">
+        <h2>Need help?</h2>
+        <ol>
+          <li>
+            If a ride failed, click <strong>Copy Details</strong> under it.
+          </li>
+          <li>
+            Email <a href="mailto:jens@jenssogaard.com">jens@jenssogaard.com</a>
+            and paste the details.
+          </li>
+          <li>
+            If asked, attach the log: menu bar icon ›
+            <strong>Show Log in Finder</strong>.
+          </li>
+        </ol>
+      </section>
+
       <footer>
-        <p>Compatible with Suunto watches and the Suunto app · <a href="https://www.suunto.com">suunto.com</a></p>
         <p>
-          IndoorTrainerSync is made by Sogaard Inc ·
+          Compatible with Suunto watches and the Suunto app ·
+          <a href="https://www.suunto.com">suunto.com</a>
+        </p>
+        <p>
+          IndoorTrainerSync is made by Jens Søgaard ·
           <a href="mailto:jens@jenssogaard.com">jens@jenssogaard.com</a> ·
           <a href="privacy.html">Privacy policy</a> ·
           <a href="terms.html">Terms of use</a>
