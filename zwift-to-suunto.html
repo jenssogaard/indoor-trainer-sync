@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>How to sync Zwift to Suunto · IndoorTrainerSync</title>
+    <link rel="icon" href="icon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="apple-touch-icon.png" />
+    <meta
+      name="description"
+      content="Zwift doesn't connect to Suunto. Here are the ways to get your Zwift rides into the Suunto app so they count toward your training load: manual FIT upload, RunGap, recording on the watch, or automatic upload from your Mac."
+    />
+    <link
+      rel="canonical"
+      href="https://jenssogaard.github.io/indoor-trainer-sync/zwift-to-suunto.html"
+    />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="IndoorTrainerSync" />
+    <meta property="og:title" content="How to sync Zwift to Suunto" />
+    <meta
+      property="og:description"
+      content="The ways to get your Zwift rides into the Suunto app so they count toward your training load."
+    />
+    <meta
+      property="og:url"
+      content="https://jenssogaard.github.io/indoor-trainer-sync/zwift-to-suunto.html"
+    />
+    <meta
+      property="og:image"
+      content="https://jenssogaard.github.io/indoor-trainer-sync/og-image.png"
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="stylesheet" href="style.css" />
+    <script
+      data-goatcounter="https://stats.jenssogaard.com/count"
+      async
+      src="https://stats.jenssogaard.com/count.js"
+    ></script>
+  </head>
+  <body>
+    <div class="wrap">
+      <header class="top">
+        <a class="logo" href="./"
+          ><img class="logo-mark" src="icon.svg" alt="" />IndoorTrainerSync</a
+        >
+        <nav><a href="./">Home</a><a href="./#faq">FAQ</a></nav>
+      </header>
+
+      <main class="legal">
+        <h1>How to sync Zwift to Suunto</h1>
+        <p>
+          Zwift connects to Strava, Garmin Connect and TrainingPeaks, but not to
+          Suunto. So if you ride indoors on Zwift and wear a Suunto watch, your
+          Zwift rides don't show up in the Suunto app, and your training load
+          (TSS, fitness, fatigue and form) misses all your indoor riding.
+        </p>
+        <p>There are four ways to get your Zwift rides into Suunto.</p>
+
+        <h2>1. Upload the FIT file by hand</h2>
+        <p>
+          Zwift saves every ride as a FIT file in
+          <strong>Documents › Zwift › Activities</strong> on your computer. You
+          can send that file to Suunto through a training service that connects
+          to the Suunto app and accepts FIT uploads, such as Runalyze.
+        </p>
+        <ul>
+          <li>Works with Zwift on Mac or Windows.</li>
+          <li>Keeps your power data, so training load is based on watts.</li>
+          <li>You have to do it after every ride.</li>
+        </ul>
+
+        <h2>2. Zwift → Strava → Suunto with RunGap</h2>
+        <p>
+          Let Zwift upload to Strava as usual, then use RunGap, an iPhone app,
+          to send the activity from Strava on to the Suunto app.
+        </p>
+        <ul>
+          <li>Works wherever you ride Zwift, including Apple TV and iPad.</li>
+          <li>Needs Strava and an iPhone, and you share each ride by hand.</li>
+          <li>
+            If the Suunto app also syncs to Strava, make sure the ride doesn't
+            end up on Strava twice.
+          </li>
+        </ul>
+
+        <h2>3. Record the ride on your watch as well</h2>
+        <p>
+          Start an indoor cycling workout on your Suunto watch while you ride,
+          and pair the watch with your smart trainer or power meter so it
+          records power too.
+        </p>
+        <ul>
+          <li>Nothing to upload: the watch syncs the workout itself.</li>
+          <li>
+            The trainer has to connect to both Zwift and the watch at once,
+            which not every setup allows.
+          </li>
+          <li>
+            Turn off automatic sharing to Strava in one of the apps, or the ride
+            shows up twice.
+          </li>
+        </ul>
+
+        <h2>4. Upload automatically from your Mac</h2>
+        <p>
+          <a href="./">IndoorTrainerSync</a> is a free Mac app that does option
+          1 for you. It watches the folder where Zwift saves your rides and
+          uploads each finished ride to your Suunto account through Suunto's
+          official API, with power, heart rate, cadence and speed.
+        </p>
+        <ul>
+          <li>
+            No exporting, no Strava in between, nothing to do after a ride.
+          </li>
+          <li>Rides count toward TSS, fitness and form in the Suunto app.</li>
+          <li>Sign in with Suunto once; it never asks for your Zwift login.</li>
+          <li>
+            Needs Zwift on a Mac (macOS 14 or later). It doesn't work with Zwift
+            on Windows, Apple TV, iPad or phones, because those don't store ride
+            files other apps can reach.
+          </li>
+        </ul>
+        <p>
+          <a
+            class="btn mac-download"
+            data-goatcounter-click="download-guide"
+            href="https://github.com/jenssogaard/indoor-trainer-sync/releases/latest/download/IndoorTrainerSync.zip"
+            >Download for Mac</a
+          >
+        </p>
+        <p class="phone-hint">
+          IndoorTrainerSync is a Mac app: open this page on your Mac to download
+          it.
+        </p>
+
+        <h2>Will the ride show up on my watch?</h2>
+        <p>
+          Uploaded rides appear in the Suunto app, and your watch counts them in
+          its training load. They don't appear in the watch's logbook, because
+          Suunto keeps the logbook for workouts recorded on the watch. That's
+          true for every upload option above; only option 3 puts the ride in the
+          logbook.
+        </p>
+      </main>
+
+      <footer>
+        <p>
+          IndoorTrainerSync is not affiliated with Zwift, Inc., Suunto Oy,
+          Strava or RunGap. Zwift and Suunto are trademarks of their respective
+          owners.
+        </p>
+      </footer>
+    </div>
+  </body>
+</html>
